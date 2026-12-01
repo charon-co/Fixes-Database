@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-18T00:47:18.245Z",
-  "totalGames": 2185,
-  "mappedAppIds": 1899,
+  "generatedAt": "2026-12-01T01:33:02.791Z",
+  "totalGames": 2193,
+  "mappedAppIds": 1904,
   "by_appid": {
     "70": {
       "id": "17693",
@@ -16519,6 +16519,15 @@
       "image": "https://online-fix.me/uploads/posts/2026-02/863967858_poster.jpg",
       "appId": "4069520"
     },
+    "4071650": {
+      "id": "18307",
+      "title": "Stream Train",
+      "originalTitle": "Stream Train по сети",
+      "url": "https://online-fix.me/games/adventures/18307-stream-train-po-seti.html",
+      "category": "adventures",
+      "image": "https://online-fix.me/uploads/posts/2026-11/2377768502_poster.jpg",
+      "appId": "4071650"
+    },
     "4074010": {
       "id": "18190",
       "title": "Dig, Dig, Die",
@@ -17023,6 +17032,15 @@
       "image": "https://online-fix.me/uploads/posts/2026-10/3871759290_poster.jpg",
       "appId": "4968640"
     },
+    "4990940": {
+      "id": "18314",
+      "title": "PC Store Together",
+      "originalTitle": "PC Store Together по сети",
+      "url": "https://online-fix.me/games/sandbox/18314-pc-store-together-po-seti.html",
+      "category": "sandbox",
+      "image": "https://online-fix.me/uploads/posts/2026-11/3206239942_poster.jpg",
+      "appId": "4990940"
+    },
     "5020310": {
       "id": "18259",
       "title": "Dub Together",
@@ -17031,6 +17049,15 @@
       "category": "simulator",
       "image": "https://online-fix.me/uploads/posts/2026-09/2044304909_poster.jpg",
       "appId": "5020310"
+    },
+    "5037200": {
+      "id": "18312",
+      "title": "just volleyball",
+      "originalTitle": "just volleyball по сети",
+      "url": "https://online-fix.me/games/simulator/18312-just-volleyball-po-seti.html",
+      "category": "simulator",
+      "image": "https://online-fix.me/uploads/posts/2026-11/1586497338_poster.jpg",
+      "appId": "5037200"
     },
     "5053820": {
       "id": "18215",
@@ -17077,6 +17104,15 @@
       "image": "https://online-fix.me/uploads/posts/2026-10/2702306276_poster.jpg",
       "appId": "5155360"
     },
+    "5228920": {
+      "id": "18308",
+      "title": "Brick by Brick: Tidy Up the Small Town!",
+      "originalTitle": "Brick By Brick Tidy Up The Small Town! по сети",
+      "url": "https://online-fix.me/games/puzzles/18308-brick-by-brick-tidy-up-the-small-town-po-seti.html",
+      "category": "puzzles",
+      "image": "https://online-fix.me/uploads/posts/2026-11/1420867909_poster.jpg",
+      "appId": "5228920"
+    },
     "5306540": {
       "id": "18298",
       "title": "Groundwork Simulator",
@@ -17094,6 +17130,15 @@
       "category": "simulator",
       "image": "https://online-fix.me/uploads/posts/2026-10/3601761619_poster.jpg",
       "appId": "5335510"
+    },
+    "5527800": {
+      "id": "18313",
+      "title": "No Asteroids",
+      "originalTitle": "No Asteroids по сети",
+      "url": "https://online-fix.me/games/simulator/18313-no-asteroids-po-seti.html",
+      "category": "simulator",
+      "image": "https://online-fix.me/uploads/posts/2026-11/3179733454_poster.jpg",
+      "appId": "5527800"
     }
   },
   "by_name": {
@@ -36761,6 +36806,78 @@
       "category": "officialservers",
       "image": "https://online-fix.me/uploads/posts/2026-11/2051531000_poster.jpg",
       "appId": "5118500"
+    },
+    "pc store together": {
+      "id": "18314",
+      "title": "PC Store Together",
+      "originalTitle": "PC Store Together по сети",
+      "url": "https://online-fix.me/games/sandbox/18314-pc-store-together-po-seti.html",
+      "category": "sandbox",
+      "image": "https://online-fix.me/uploads/posts/2026-11/3206239942_poster.jpg",
+      "appId": "4990940"
+    },
+    "no asteroids": {
+      "id": "18313",
+      "title": "No Asteroids",
+      "originalTitle": "No Asteroids по сети",
+      "url": "https://online-fix.me/games/simulator/18313-no-asteroids-po-seti.html",
+      "category": "simulator",
+      "image": "https://online-fix.me/uploads/posts/2026-11/3179733454_poster.jpg",
+      "appId": "5527800"
+    },
+    "just volleyball": {
+      "id": "18312",
+      "title": "just volleyball",
+      "originalTitle": "just volleyball по сети",
+      "url": "https://online-fix.me/games/simulator/18312-just-volleyball-po-seti.html",
+      "category": "simulator",
+      "image": "https://online-fix.me/uploads/posts/2026-11/1586497338_poster.jpg",
+      "appId": "5037200"
+    },
+    "worst class ever": {
+      "id": "18310",
+      "title": "Worst Class Ever",
+      "originalTitle": "Worst Class Ever по сети",
+      "url": "https://online-fix.me/games/adventures/18310-worst-class-ever-po-seti.html",
+      "category": "adventures",
+      "image": "https://online-fix.me/uploads/posts/2026-11/3315066368_poster.jpg",
+      "appId": null
+    },
+    "grand theft timeline": {
+      "id": "18309",
+      "title": "Grand Theft Timeline",
+      "originalTitle": "Grand Theft Timeline по сети",
+      "url": "https://online-fix.me/games/adventures/18309-grand-theft-timeline-po-seti.html",
+      "category": "adventures",
+      "image": "https://online-fix.me/uploads/posts/2026-11/3592310030_poster.jpg",
+      "appId": null
+    },
+    "brick by brick tidy up the small town!": {
+      "id": "18308",
+      "title": "Brick by Brick: Tidy Up the Small Town!",
+      "originalTitle": "Brick By Brick Tidy Up The Small Town! по сети",
+      "url": "https://online-fix.me/games/puzzles/18308-brick-by-brick-tidy-up-the-small-town-po-seti.html",
+      "category": "puzzles",
+      "image": "https://online-fix.me/uploads/posts/2026-11/1420867909_poster.jpg",
+      "appId": "5228920"
+    },
+    "brick by brick tidy up the small town": {
+      "id": "18308",
+      "title": "Brick by Brick: Tidy Up the Small Town!",
+      "originalTitle": "Brick By Brick Tidy Up The Small Town! по сети",
+      "url": "https://online-fix.me/games/puzzles/18308-brick-by-brick-tidy-up-the-small-town-po-seti.html",
+      "category": "puzzles",
+      "image": "https://online-fix.me/uploads/posts/2026-11/1420867909_poster.jpg",
+      "appId": "5228920"
+    },
+    "stream train": {
+      "id": "18307",
+      "title": "Stream Train",
+      "originalTitle": "Stream Train по сети",
+      "url": "https://online-fix.me/games/adventures/18307-stream-train-po-seti.html",
+      "category": "adventures",
+      "image": "https://online-fix.me/uploads/posts/2026-11/2377768502_poster.jpg",
+      "appId": "4071650"
     }
   }
 }
