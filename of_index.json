@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T01:33:02.791Z",
-  "totalGames": 2193,
-  "mappedAppIds": 1904,
+  "generatedAt": "2026-12-03T06:43:04.835Z",
+  "totalGames": 2195,
+  "mappedAppIds": 1905,
   "by_appid": {
     "70": {
       "id": "17693",
@@ -17130,6 +17130,15 @@
       "category": "simulator",
       "image": "https://online-fix.me/uploads/posts/2026-10/3601761619_poster.jpg",
       "appId": "5335510"
+    },
+    "5378110": {
+      "id": "18311",
+      "title": "One More Lawn",
+      "originalTitle": "One More Lawn по сети",
+      "url": "https://online-fix.me/games/simulator/18311-one-more-lawn-po-seti.html",
+      "category": "simulator",
+      "image": "https://online-fix.me/uploads/posts/2026-11/4123207016_poster.jpg",
+      "appId": "5378110"
     },
     "5527800": {
       "id": "18313",
@@ -36878,6 +36887,24 @@
       "category": "adventures",
       "image": "https://online-fix.me/uploads/posts/2026-11/2377768502_poster.jpg",
       "appId": "4071650"
+    },
+    "one more lawn": {
+      "id": "18311",
+      "title": "One More Lawn",
+      "originalTitle": "One More Lawn по сети",
+      "url": "https://online-fix.me/games/simulator/18311-one-more-lawn-po-seti.html",
+      "category": "simulator",
+      "image": "https://online-fix.me/uploads/posts/2026-11/4123207016_poster.jpg",
+      "appId": "5378110"
+    },
+    "hela of mice and magic": {
+      "id": "18315",
+      "title": "Hela of Mice and Magic",
+      "originalTitle": "Hela of Mice and Magic по сети",
+      "url": "https://online-fix.me/games/officialservers/18315-hela-of-mice-and-magic-po-seti.html",
+      "category": "officialservers",
+      "image": "https://online-fix.me/uploads/posts/2026-12/1785994213_poster.jpg",
+      "appId": null
     }
   }
 }
