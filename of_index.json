@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T06:43:04.835Z",
-  "totalGames": 2195,
-  "mappedAppIds": 1905,
+  "generatedAt": "2026-12-04T07:38:54.813Z",
+  "totalGames": 2196,
+  "mappedAppIds": 1906,
   "by_appid": {
     "70": {
       "id": "17693",
@@ -7086,6 +7086,15 @@
       "category": "fighting",
       "image": "https://online-fix.me/uploads/posts/2020-04/1035377326_poster.jpg",
       "appId": "1090630"
+    },
+    "1091500": {
+      "id": "18316",
+      "title": "Cyberpunk 2077",
+      "originalTitle": "Cyberpunk 2077 по сети",
+      "url": "https://online-fix.me/games/officialservers/18316-cyberpunk-2077-po-seti.html",
+      "category": "officialservers",
+      "image": "https://online-fix.me/uploads/posts/2026-12/898043987_poster.jpg",
+      "appId": "1091500"
     },
     "1094060": {
       "id": "16212",
@@ -36905,6 +36914,15 @@
       "category": "officialservers",
       "image": "https://online-fix.me/uploads/posts/2026-12/1785994213_poster.jpg",
       "appId": null
+    },
+    "cyberpunk 2077": {
+      "id": "18316",
+      "title": "Cyberpunk 2077",
+      "originalTitle": "Cyberpunk 2077 по сети",
+      "url": "https://online-fix.me/games/officialservers/18316-cyberpunk-2077-po-seti.html",
+      "category": "officialservers",
+      "image": "https://online-fix.me/uploads/posts/2026-12/898043987_poster.jpg",
+      "appId": "1091500"
     }
   }
 }
