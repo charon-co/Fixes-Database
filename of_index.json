@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T03:32:45.352Z",
-  "totalGames": 2197,
-  "mappedAppIds": 1907,
+  "generatedAt": "2026-12-09T20:19:36.105Z",
+  "totalGames": 2198,
+  "mappedAppIds": 1908,
   "by_appid": {
     "70": {
       "id": "17693",
@@ -17157,6 +17157,15 @@
       "category": "simulator",
       "image": "https://online-fix.me/uploads/posts/2026-11/4123207016_poster.jpg",
       "appId": "5378110"
+    },
+    "5472080": {
+      "id": "18318",
+      "title": "SHRED A BILLION",
+      "originalTitle": "SHRED A BILLION по сети",
+      "url": "https://online-fix.me/games/simulator/18318-shred-a-billion-po-seti.html",
+      "category": "simulator",
+      "image": "https://online-fix.me/uploads/posts/2026-12/1456591845_poster.jpg",
+      "appId": "5472080"
     },
     "5527800": {
       "id": "18313",
@@ -36941,6 +36950,15 @@
       "category": "sandbox",
       "image": "https://online-fix.me/uploads/posts/2026-12/392044449_poster.jpg",
       "appId": "5275590"
+    },
+    "shred a billion": {
+      "id": "18318",
+      "title": "SHRED A BILLION",
+      "originalTitle": "SHRED A BILLION по сети",
+      "url": "https://online-fix.me/games/simulator/18318-shred-a-billion-po-seti.html",
+      "category": "simulator",
+      "image": "https://online-fix.me/uploads/posts/2026-12/1456591845_poster.jpg",
+      "appId": "5472080"
     }
   }
 }
