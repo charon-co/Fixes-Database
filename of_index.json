@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T07:38:54.813Z",
-  "totalGames": 2196,
-  "mappedAppIds": 1906,
+  "generatedAt": "2026-12-09T03:32:45.352Z",
+  "totalGames": 2197,
+  "mappedAppIds": 1907,
   "by_appid": {
     "70": {
       "id": "17693",
@@ -17121,6 +17121,15 @@
       "category": "puzzles",
       "image": "https://online-fix.me/uploads/posts/2026-11/1420867909_poster.jpg",
       "appId": "5228920"
+    },
+    "5275590": {
+      "id": "18317",
+      "title": "Dirt Town",
+      "originalTitle": "Dirt Town по сети",
+      "url": "https://online-fix.me/games/sandbox/18317-dirt-town-po-seti.html",
+      "category": "sandbox",
+      "image": "https://online-fix.me/uploads/posts/2026-12/392044449_poster.jpg",
+      "appId": "5275590"
     },
     "5306540": {
       "id": "18298",
@@ -36923,6 +36932,15 @@
       "category": "officialservers",
       "image": "https://online-fix.me/uploads/posts/2026-12/898043987_poster.jpg",
       "appId": "1091500"
+    },
+    "dirt town": {
+      "id": "18317",
+      "title": "Dirt Town",
+      "originalTitle": "Dirt Town по сети",
+      "url": "https://online-fix.me/games/sandbox/18317-dirt-town-po-seti.html",
+      "category": "sandbox",
+      "image": "https://online-fix.me/uploads/posts/2026-12/392044449_poster.jpg",
+      "appId": "5275590"
     }
   }
 }
