@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T20:19:36.105Z",
-  "totalGames": 2198,
+  "generatedAt": "2026-12-12T05:33:34.679Z",
+  "totalGames": 2199,
   "mappedAppIds": 1908,
   "by_appid": {
     "70": {
@@ -36959,6 +36959,15 @@
       "category": "simulator",
       "image": "https://online-fix.me/uploads/posts/2026-12/1456591845_poster.jpg",
       "appId": "5472080"
+    },
+    "how they built the pyramids": {
+      "id": "18319",
+      "title": "How They Built the Pyramids",
+      "originalTitle": "How They Built the Pyramids Online",
+      "url": "https://online-fix.me/games/simulator/18319-how-they-built-the-pyramids-online.html",
+      "category": "simulator",
+      "image": "https://online-fix.me/uploads/posts/2026-12/737360523_poster.jpg",
+      "appId": null
     }
   }
 }
