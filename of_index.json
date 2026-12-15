@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T05:33:34.679Z",
-  "totalGames": 2199,
-  "mappedAppIds": 1908,
+  "generatedAt": "2026-12-15T09:50:42.020Z",
+  "totalGames": 2200,
+  "mappedAppIds": 1909,
   "by_appid": {
     "70": {
       "id": "17693",
@@ -16986,6 +16986,15 @@
       "category": "simulator",
       "image": "https://online-fix.me/uploads/posts/2026-09/3127650457_poster.jpg",
       "appId": "4800590"
+    },
+    "4824220": {
+      "id": "18320",
+      "title": "Meltdown Crew",
+      "originalTitle": "Meltdown Crew по сети",
+      "url": "https://online-fix.me/games/simulator/18320-meltdown-crew-po-seti.html",
+      "category": "simulator",
+      "image": "https://online-fix.me/uploads/posts/2026-12/1337340443_poster.jpg",
+      "appId": "4824220"
     },
     "4883580": {
       "id": "18213",
@@ -36968,6 +36977,15 @@
       "category": "simulator",
       "image": "https://online-fix.me/uploads/posts/2026-12/737360523_poster.jpg",
       "appId": null
+    },
+    "meltdown crew": {
+      "id": "18320",
+      "title": "Meltdown Crew",
+      "originalTitle": "Meltdown Crew по сети",
+      "url": "https://online-fix.me/games/simulator/18320-meltdown-crew-po-seti.html",
+      "category": "simulator",
+      "image": "https://online-fix.me/uploads/posts/2026-12/1337340443_poster.jpg",
+      "appId": "4824220"
     }
   }
 }
