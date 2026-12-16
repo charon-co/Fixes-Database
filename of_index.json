@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T09:50:42.020Z",
-  "totalGames": 2200,
-  "mappedAppIds": 1909,
+  "generatedAt": "2026-12-16T05:44:59.437Z",
+  "totalGames": 2202,
+  "mappedAppIds": 1910,
   "by_appid": {
     "70": {
       "id": "17693",
@@ -16221,6 +16221,15 @@
       "category": "simulator",
       "image": "https://online-fix.me/uploads/posts/2026-04/3053609484_poster.jpg",
       "appId": "3732960"
+    },
+    "3734220": {
+      "id": "18321",
+      "title": "Guns of Eschaton",
+      "originalTitle": "Guns of Eschaton по сети",
+      "url": "https://online-fix.me/games/adventures/18321-guns-of-eschaton-po-seti.html",
+      "category": "adventures",
+      "image": "https://online-fix.me/uploads/posts/2026-12/3251002330_poster.jpg",
+      "appId": "3734220"
     },
     "3734890": {
       "id": "18153",
@@ -36986,6 +36995,24 @@
       "category": "simulator",
       "image": "https://online-fix.me/uploads/posts/2026-12/1337340443_poster.jpg",
       "appId": "4824220"
+    },
+    "sonic pico park": {
+      "id": "18322",
+      "title": "SONIC PICO PARK",
+      "originalTitle": "SONIC PICO PARK по сети",
+      "url": "https://online-fix.me/games/puzzles/18322-sonic-pico-park-po-seti.html",
+      "category": "puzzles",
+      "image": "https://online-fix.me/uploads/posts/2026-12/3251435288_poster.jpg",
+      "appId": null
+    },
+    "guns of eschaton": {
+      "id": "18321",
+      "title": "Guns of Eschaton",
+      "originalTitle": "Guns of Eschaton по сети",
+      "url": "https://online-fix.me/games/adventures/18321-guns-of-eschaton-po-seti.html",
+      "category": "adventures",
+      "image": "https://online-fix.me/uploads/posts/2026-12/3251002330_poster.jpg",
+      "appId": "3734220"
     }
   }
 }
