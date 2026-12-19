@@ -9,7 +9,15 @@ $ErrorActionPreference = "Stop"
 Set-Location $PSScriptRoot
 
 if (-not $ZipPath) {
-  $ZipPath = (Read-Host "Drag & drop or paste path to .zip file").Trim('"').Trim()
+  Add-Type -AssemblyName System.Windows.Forms
+  $dialog = New-Object System.Windows.Forms.OpenFileDialog
+  $dialog.Title = "Select fix .zip file to upload"
+  $dialog.Filter = "ZIP files (*.zip)|*.zip|All files (*.*)|*.*"
+  if ($dialog.ShowDialog() -eq [System.Windows.Forms.DialogResult]::OK) {
+    $ZipPath = $dialog.FileName
+  } else {
+    $ZipPath = (Read-Host "Drag & drop or paste path to .zip file").Trim('"').Trim()
+  }
 }
 if (-not (Test-Path $ZipPath)) {
   throw "File not found: $ZipPath"
@@ -19,6 +27,15 @@ if (-not $AppId) {
   $defaultId = [System.IO.Path]::GetFileNameWithoutExtension($ZipPath)
   $inputId = Read-Host "Enter AppID (press Enter for '$defaultId')"
   $AppId = if ($inputId) { $inputId.Trim() } else { $defaultId }
+
+  if (-not $Name) {
+    $inputName = Read-Host "Game name (press Enter to auto-fetch from Steam)"
+    if ($inputName) { $Name = $inputName.Trim() }
+  }
+  if (-not $Tags) {
+    $inputTags = Read-Host "Tags comma-separated (press Enter for 'bypass')"
+    if ($inputTags) { $Tags = $inputTags.Trim() }
+  }
 }
 
 if ($AppId -notmatch '^\d+$') {
