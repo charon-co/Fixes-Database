@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T05:44:59.437Z",
-  "totalGames": 2202,
-  "mappedAppIds": 1910,
+  "generatedAt": "2026-12-19T04:36:50.420Z",
+  "totalGames": 2203,
+  "mappedAppIds": 1911,
   "by_appid": {
     "70": {
       "id": "17693",
@@ -17139,6 +17139,15 @@
       "category": "puzzles",
       "image": "https://online-fix.me/uploads/posts/2026-11/1420867909_poster.jpg",
       "appId": "5228920"
+    },
+    "5246700": {
+      "id": "18323",
+      "title": "Defilade",
+      "originalTitle": "Defilade по сети",
+      "url": "https://online-fix.me/games/simulator/18323-defilade-po-seti.html",
+      "category": "simulator",
+      "image": "https://online-fix.me/uploads/posts/2026-12/2168684213_poster.jpg",
+      "appId": "5246700"
     },
     "5275590": {
       "id": "18317",
@@ -37013,6 +37022,15 @@
       "category": "adventures",
       "image": "https://online-fix.me/uploads/posts/2026-12/3251002330_poster.jpg",
       "appId": "3734220"
+    },
+    "defilade": {
+      "id": "18323",
+      "title": "Defilade",
+      "originalTitle": "Defilade по сети",
+      "url": "https://online-fix.me/games/simulator/18323-defilade-po-seti.html",
+      "category": "simulator",
+      "image": "https://online-fix.me/uploads/posts/2026-12/2168684213_poster.jpg",
+      "appId": "5246700"
     }
   }
 }
