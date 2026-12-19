@@ -1,5 +1,7 @@
 @echo off
 setlocal
-powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0upload.ps1" -ZipPath "%~1"
+set "SCRIPT=%~dp0upload.ps1"
+if not exist "%SCRIPT%" set "SCRIPT=C:\Users\USER\.gemini\antigravity\scratch\Fixes-Database\upload.ps1"
+powershell -NoProfile -ExecutionPolicy Bypass -File "%SCRIPT%" -ZipPath "%~1"
 echo.
 pause
